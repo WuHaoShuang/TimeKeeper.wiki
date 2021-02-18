@@ -1,5 +1,5 @@
 # TimeKeeper项目策划书
-## 1.TimeKeeper综述
+## TimeKeeper综述
 游戏名称Timekeeper（时光守护者），A Thief Of Time（时间盗贼）。
 时间回溯机制相关解密类游戏，通过时间回溯来发现隐藏在暗处的线索，通过获取的线索来推进剧情。
 剧情
