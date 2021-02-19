@@ -14,12 +14,12 @@ AVG 类似 命运石之门。主要工作量在文案和立绘
 或者动作类解密游戏 类似Undertale。主要工作量在关卡设计。
 ## 美术风格
 背景是生化病毒导致的末日  
-地上-城市废土风，城市被动植物占领。偏阴暗滤镜，冷色调。后续随着剧情推进，不同结局的走向色调渐渐变亮或者暗。参考《爱，死亡与机器人》第二集。
-![爱死机第二集](https://github.com/WuHaoShuang/TimeKeeper/blob/main/Image/%E7%88%B1%E6%AD%BB%E6%9C%BA_2.jpg)
-地下-阴暗，没有阳光。参考《我的世界-地下城》
-![我的世界地下城](https://github.com/WuHaoShuang/TimeKeeper/blob/main/Image/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C%E5%9C%B0%E4%B8%8B%E5%9F%8E.jpg)
-地上野外-绿色环绕 。参考《怪物猎人-世界》
-![怪猎世界](https://github.com/WuHaoShuang/TimeKeeper/blob/main/Image/%E6%80%AA%E7%8C%8E-%E4%B8%96%E7%95%8C.jpg)
+地上-城市废土风，城市被动植物占领。偏阴暗滤镜，冷色调。后续随着剧情推进，不同结局的走向色调渐渐变亮或者暗。参考《爱，死亡与机器人》第二集。  
+![1](https://github.com/WuHaoShuang/TimeKeeper/blob/main/Image/%E7%88%B1%E6%AD%BB%E6%9C%BA_2.jpg)  
+地下-阴暗，没有阳光。参考《我的世界-地下城》  
+![2](https://github.com/WuHaoShuang/TimeKeeper/blob/main/Image/%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C%E5%9C%B0%E4%B8%8B%E5%9F%8E.jpg)  
+地上野外-绿色环绕 。参考《怪物猎人-世界》  
+![3](https://github.com/WuHaoShuang/TimeKeeper/blob/main/Image/%E6%80%AA%E7%8C%8E-%E4%B8%96%E7%95%8C.jpg)  
 ## 音效风格
 地底城市是压抑，低沉。  
 地上城市是激进  
